@@ -1,0 +1,445 @@
+/* =======================================================
+   WEATHER FORECAST APP
+   Premium Glassmorphism Theme
+=======================================================*/
+
+/* -------------------- Background -------------------- */
+
+.stApp{
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+}
+
+/* Dark Overlay */
+
+.stApp::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.35);
+    z-index:-1;
+}
+
+/* ---------------- Main Container ---------------- */
+
+.block-container{
+
+    padding-top:25px;
+    padding-bottom:40px;
+    padding-left:40px;
+    padding-right:40px;
+
+}
+
+/* ---------------- Headers ---------------- */
+
+h1{
+
+    color:white;
+    font-size:50px;
+    font-weight:700;
+
+}
+
+h2{
+
+    color:white;
+    font-weight:600;
+
+}
+
+h3{
+
+    color:white;
+}
+
+p,label{
+
+    color:white;
+
+}
+
+/* ---------------- Glass Card ---------------- */
+
+.glass{
+
+    background:rgba(255,255,255,.10);
+
+    backdrop-filter:blur(20px);
+
+    -webkit-backdrop-filter:blur(20px);
+
+    border-radius:25px;
+
+    border:1px solid rgba(255,255,255,.18);
+
+    box-shadow:0 8px 32px rgba(0,0,0,.35);
+
+    padding:25px;
+
+    margin-bottom:25px;
+
+}
+
+/* ---------------- Text Input ---------------- */
+
+/* Search Box */
+/* Search Box */
+
+div[data-baseweb="input"] input {
+
+    color: black !important;
+
+    -webkit-text-fill-color: black !important;
+
+    caret-color: black !important;
+
+    background: rgba(255,255,255,0.95) !important;
+
+    border-radius: 15px;
+
+    font-size: 18px;
+
+    padding-left: 15px;
+}
+
+div[data-baseweb="input"] input::placeholder {
+
+    color: #666666 !important;
+}
+/* ---------------- Buttons ---------------- */
+
+.stButton>button{
+
+    width:100%;
+
+    height:50px;
+
+    border-radius:15px;
+
+    border:1px solid rgba(255,255,255,.18);
+
+    background:rgba(20,70,180,.55);
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    backdrop-filter:blur(10px);
+
+    transition:.3s;
+
+}
+
+.stButton>button:hover{
+
+    background:rgba(40,120,255,.8);
+
+    transform:scale(1.02);
+
+}
+
+/* ---------------- Metric Cards ---------------- */
+
+div[data-testid="metric-container"]{
+
+    background:rgba(255,255,255,.10);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.15);
+
+    padding:20px;
+
+    box-shadow:0 6px 25px rgba(0,0,0,.25);
+
+}
+
+/* Metric Labels */
+
+div[data-testid="metric-container"] label{
+
+    color:white;
+
+}
+
+/* Metric Values */
+
+div[data-testid="metric-container"] div{
+
+    color:white;
+
+}
+
+/* ---------------- Images ---------------- */
+
+img{
+
+    border-radius:15px;
+
+}
+
+/* ---------------- Divider ---------------- */
+
+hr{
+
+    border:1px solid rgba(255,255,255,.18);
+
+}
+
+/* ---------------- Containers ---------------- */
+
+div[data-testid="stVerticalBlock"]{
+
+    gap:15px;
+
+}
+
+/* ---------------- Plotly Charts ---------------- */
+
+.js-plotly-plot{
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    padding:10px;
+
+}
+
+/* ---------------- Scrollbar ---------------- */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#6f9fff;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+/* ---------------- Sidebar ---------------- */
+
+section[data-testid="stSidebar"]{
+
+    background:rgba(0,0,0,.45);
+
+    backdrop-filter:blur(20px);
+
+}
+
+/* ---------------- Caption ---------------- */
+
+.css-10trblm{
+
+    color:white;
+
+}
+
+/* ---------------- Footer ---------------- */
+
+footer{
+
+    visibility:hidden;
+
+}
+
+/* Hide Streamlit Menu */
+
+#MainMenu{
+
+    visibility:hidden;
+
+}
+
+header{
+
+    visibility:hidden;
+
+}
+/* Glass effect for bordered containers */
+/* ===========================
+   Glass Containers
+=========================== */
+
+/* Forecast Cards Only */
+
+div[data-testid="column"] > div > div[data-testid="stVerticalBlockBorderWrapper"]{
+
+    border-radius:18px;
+
+    background:rgba(255,255,255,.10);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.18);
+
+    padding:15px;
+
+    text-align:center;
+
+    transition:.3s;
+
+    height:190px;
+}
+
+div[data-testid="column"] > div > div[data-testid="stVerticalBlockBorderWrapper"]:hover{
+
+    transform:translateY(-5px);
+
+    background:rgba(255,255,255,.18);
+
+}
+
+/* Metric cards */
+[data-testid="stMetric"]{
+    background: rgba(255,255,255,0.08);
+    border-radius:15px;
+    padding:15px;
+}
+/* ===================================
+   Forecast Cards
+=================================== */
+
+div[data-testid="column"] [data-testid="stVerticalBlockBorderWrapper"]{
+
+    min-height:180px;
+
+    padding:15px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:18px;
+}
+
+/* Center Image */
+
+.stImage{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.stImage img{
+
+    margin:auto;
+
+}
+
+/* Center Caption */
+
+[data-testid="stCaptionContainer"]{
+
+    text-align:center;
+
+}
+
+/* Small gap */
+
+div[data-testid="stVerticalBlock"]{
+
+    gap:10px;
+
+}
+
+/* ==========================
+   Forecast Cards
+========================== */
+
+/* .forecast-card{
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+
+    border: 1px solid rgba(255,255,255,0.20);
+
+    border-radius:20px;
+
+    padding:18px;
+
+    text-align:center;
+
+    min-height:180px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.25);
+
+    transition:0.3s;
+
+    cursor:pointer;
+}
+
+.forecast-card:hover{
+
+    transform:translateY(-5px);
+
+    background:rgba(255,255,255,.18);
+
+}
+
+.forecast-time{
+
+    font-size:18px;
+
+    font-weight:600;
+
+    color:white;
+
+    margin-bottom:10px;
+
+}
+
+.forecast-temp{
+
+    font-size:28px;
+
+    font-weight:bold;
+
+    color:white;
+
+    margin-top:10px;
+
+}
+
+.forecast-desc{
+
+    font-size:14px;
+
+    color:#eeeeee;
+
+    margin-top:8px;
+
+}
+
+.forecast-card img{
+
+    width:70px;
+
+    display:block;
+
+    margin:auto;
+
+} */
